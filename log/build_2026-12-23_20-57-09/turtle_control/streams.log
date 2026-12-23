@@ -1,0 +1,23 @@
+[0.484s] Invoking command in '/home/tony/ros2_ws/build/turtle_control': PYTHONPATH=/home/tony/ros2_ws/build/turtle_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tony/ros2_ws/install/turtle_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/tony/ros2_ws/build/turtle_control/build --no-deps symlink_data
+[0.622s] running develop
+[0.701s] running egg_info
+[0.701s] creating turtle_control.egg-info
+[0.701s] writing turtle_control.egg-info/PKG-INFO
+[0.701s] writing dependency_links to turtle_control.egg-info/dependency_links.txt
+[0.701s] writing entry points to turtle_control.egg-info/entry_points.txt
+[0.701s] writing requirements to turtle_control.egg-info/requires.txt
+[0.701s] writing top-level names to turtle_control.egg-info/top_level.txt
+[0.701s] writing manifest file 'turtle_control.egg-info/SOURCES.txt'
+[0.702s] reading manifest file 'turtle_control.egg-info/SOURCES.txt'
+[0.702s] writing manifest file 'turtle_control.egg-info/SOURCES.txt'
+[0.703s] running build_ext
+[0.703s] Creating /home/tony/ros2_ws/install/turtle_control/lib/python3.10/site-packages/turtle-control.egg-link (link to .)
+[0.703s] 
+[0.703s] Installed /home/tony/ros2_ws/build/turtle_control
+[0.703s] running symlink_data
+[0.703s] creating /home/tony/ros2_ws/install/turtle_control/share/ament_index
+[0.703s] creating /home/tony/ros2_ws/install/turtle_control/share/ament_index/resource_index
+[0.703s] creating /home/tony/ros2_ws/install/turtle_control/share/ament_index/resource_index/packages
+[0.703s] symbolically linking /home/tony/ros2_ws/build/turtle_control/resource/turtle_control -> /home/tony/ros2_ws/install/turtle_control/share/ament_index/resource_index/packages
+[0.704s] symbolically linking /home/tony/ros2_ws/build/turtle_control/package.xml -> /home/tony/ros2_ws/install/turtle_control/share/turtle_control
+[0.719s] Invoked command in '/home/tony/ros2_ws/build/turtle_control' returned '0': PYTHONPATH=/home/tony/ros2_ws/build/turtle_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tony/ros2_ws/install/turtle_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/tony/ros2_ws/build/turtle_control/build --no-deps symlink_data

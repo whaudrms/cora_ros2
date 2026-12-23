@@ -1,0 +1,4 @@
+[console_scripts]
+publisher = turtle_control.publisher:main
+subscriber = turtle_control.subscriber:main
+
